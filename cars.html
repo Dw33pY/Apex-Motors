@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory | Apex Motors</title>
+  <meta name="description" content="Browse our curated collection of luxury and performance vehicles. New, certified pre-owned, and pre-owned automobiles from the world's finest manufacturers.">
+  <meta property="og:title" content="Inventory | Apex Motors">
+  <meta property="og:description" content="Explore our handpicked selection of extraordinary vehicles.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            apex: { dark: '#09090b', card: '#131316', border: '#23232a', muted: '#71717a', gold: '#c8a55a', 'gold-light': '#d4b46a', 'gold-dark': '#a8893d' }
+          },
+          fontFamily: { heading: ['Syne', 'sans-serif'], body: ['"DM Sans"', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-apex-dark text-white font-body overflow-x-hidden">
+
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <a href="index.html" class="font-heading font-extrabold text-xl tracking-[0.15em] text-white">APEX<span class="text-apex-gold">.</span></a>
+      <div class="hidden lg:flex items-center gap-8">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="cars.html" class="nav-link active">Inventory</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="hidden lg:block"><a href="contact.html" class="btn-gold text-sm">Book a Visit</a></div>
+      <div class="lg:hidden hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="absolute top-6 right-6 text-white text-2xl z-10" id="menuClose" aria-label="Close menu"><i class="ri-close-line"></i></button>
+    <div class="flex flex-col items-center gap-6">
+      <a href="index.html" class="mobile-menu-link">Home</a>
+      <a href="about.html" class="mobile-menu-link">About</a>
+      <a href="cars.html" class="mobile-menu-link">Inventory</a>
+      <a href="services.html" class="mobile-menu-link">Services</a>
+      <a href="contact.html" class="mobile-menu-link">Contact</a>
+    </div>
+    <div class="absolute bottom-10"><a href="contact.html" class="btn-gold">Book a Visit</a></div>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero" style="min-height:40vh">
+    <img src="https://picsum.photos/seed/apex-inventory-hero/1920/800" alt="" class="page-hero-bg">
+    <div class="page-hero-content px-6 pt-20">
+      <span class="text-apex-gold text-xs tracking-[0.3em] uppercase font-medium">Showroom</span>
+      <h1 class="font-heading font-extrabold text-4xl md:text-6xl mt-4 mb-4">Our Inventory</h1>
+      <p class="text-apex-muted max-w-lg mx-auto">Handpicked selections from the world's most prestigious manufacturers, each prepared to our exacting standards.</p>
+    </div>
+  </section>
+
+  <!-- Spotlight Featured Car -->
+  <section class="spotlight relative overflow-hidden">
+    <div class="spotlight-bg absolute inset-0">
+      <img src="https://picsum.photos/seed/apex-lambo-spotlight/1920/900" alt="" class="w-full h-full object-cover opacity-30">
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-r from-apex-dark via-apex-dark/80 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-apex-dark via-transparent to-apex-dark/50"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 py-16 md:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <span class="spotlight-anim inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-apex-gold/10 border border-apex-gold/20 text-apex-gold text-[11px] uppercase tracking-widest font-medium">
+              <i class="ri-star-fill text-[10px]"></i> Featured
+            </span>
+            <span class="badge-new spotlight-anim">New</span>
+          </div>
+          <p class="spotlight-anim text-apex-muted text-sm tracking-wider uppercase mb-2">Lamborghini</p>
+          <h2 class="spotlight-anim font-heading font-extrabold text-3xl md:text-5xl lg:text-6xl leading-[0.95] mb-4">
+            Huracán <span class="text-gradient">EVO</span>
+          </h2>
+          <div class="spotlight-anim flex items-center gap-2 text-apex-muted text-sm mb-6">
+            <span>2024</span>
+            <span class="w-1 h-1 rounded-full bg-apex-muted/50"></span>
+            <span>5.2L V10</span>
+            <span class="w-1 h-1 rounded-full bg-apex-muted/50"></span>
+            <span>631 HP</span>
+          </div>
+          <div class="spotlight-anim flex flex-wrap gap-3 mb-8">
+            <div class="spec-chip"><i class="ri-speed-line"></i> 2.9s 0-60</div>
+            <div class="spec-chip"><i class="ri-dashboard-3-line"></i> 202 mph</div>
+            <div class="spec-chip"><i class="ri-settings-3-line"></i> 7-Speed DCT</div>
+            <div class="spec-chip"><i class="ri-roadster-line"></i> AWD</div>
+          </div>
+          <div class="spotlight-anim flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            <div>
+              <span class="text-apex-muted text-xs block">Starting at</span>
+              <span class="font-heading font-extrabold text-3xl text-white">$328,000</span>
+            </div>
+            <button class="btn-gold spotlight-modal-trigger" data-car-id="5">View Details <i class="ri-arrow-right-line"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="spotlight-accent"></div>
+  </section>
+
+  <!-- Filter Bar -->
+  <section class="border-b border-apex-border sticky top-[52px] lg:top-[56px] z-40 bg-apex-dark/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0 w-full md:w-auto scrollbar-hide">
+          <button class="filter-btn active" data-filter="all">All Vehicles</button>
+          <button class="filter-btn" data-filter="new">New</button>
+          <button class="filter-btn" data-filter="cpo">Certified Pre-Owned</button>
+          <button class="filter-btn" data-filter="preowned">Pre-Owned</button>
+        </div>
+        <div class="flex items-center gap-3 w-full md:w-auto">
+          <div class="relative flex-1 md:flex-none">
+            <i class="ri-search-line absolute left-3 top-1/2 -translate-y-1/2 text-apex-muted text-sm"></i>
+            <input type="text" id="carSearch" class="search-input" placeholder="Search by name or brand...">
+          </div>
+          <select id="carSort" class="sort-select">
+            <option value="default">Sort By</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="hp-desc">Most Powerful</option>
+            <option value="year-desc">Newest First</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cars Grid -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-center justify-between mb-8">
+        <p class="text-apex-muted text-sm"><span id="carCount" class="text-white font-semibold">12</span> vehicles available</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="carsGrid">
+        <!-- Rendered by JS -->
+      </div>
+      <div id="noResults" class="hidden text-center py-20">
+        <i class="ri-car-line text-4xl text-apex-muted/30 mb-4 block"></i>
+        <p class="text-apex-muted text-lg font-medium">No vehicles found</p>
+        <p class="text-apex-muted/60 text-sm mt-1">Try adjusting your search or filter criteria.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Car Detail Modal -->
+  <div class="car-modal" id="carModal">
+    <div class="car-modal-overlay" id="modalOverlay"></div>
+    <div class="car-modal-scroll">
+      <div class="car-modal-content" id="modalContent">
+        <button class="car-modal-close" id="modalClose" aria-label="Close"><i class="ri-close-line"></i></button>
+        <div class="car-modal-image-wrap">
+          <img id="modalImage" src="" alt="" class="car-modal-image">
+          <div class="absolute inset-0 bg-gradient-to-t from-apex-card via-transparent to-transparent pointer-events-none"></div>
+        </div>
+        <div class="car-modal-details">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span id="modalCondition" class="condition-badge"></span>
+            <span id="modalYear" class="text-apex-muted text-sm"></span>
+          </div>
+          <p id="modalBrand" class="text-apex-gold text-sm uppercase tracking-wider mb-1"></p>
+          <h2 id="modalName" class="font-heading font-extrabold text-2xl md:text-3xl mb-1"></h2>
+          <p id="modalEngine" class="text-apex-muted text-sm mb-5"></p>
+          <div class="flex items-baseline gap-2 mb-6">
+            <span id="modalPrice" class="font-heading font-extrabold text-3xl text-white"></span>
+          </div>
+          <div class="specs-grid-modal" id="modalSpecs"></div>
+          <div class="modal-divider"></div>
+          <p id="modalDescription" class="text-apex-muted text-sm leading-relaxed mb-8"></p>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="contact.html" class="btn-gold flex-1 justify-center text-sm">Schedule Test Drive <i class="ri-calendar-line"></i></a>
+            <a href="contact.html" class="btn-outline flex-1 justify-center text-sm"><i class="ri-phone-line"></i> Contact Specialist</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="py-24 md:py-32 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-apex-gold/10 via-apex-dark to-apex-gold/5"></div>
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-apex-gold/5 rounded-full blur-3xl"></div>
+    <div class="relative z-10 max-w-3xl mx-auto px-6 text-center">
+      <h2 class="reveal-up font-heading font-bold text-3xl md:text-5xl mb-6">Can't Find What You're Looking For?</h2>
+      <p class="reveal-up text-apex-muted text-lg mb-10 leading-relaxed">Our network spans across the country. If we don't have it in stock, we can source it. Tell us your dream car and we'll make it happen.</p>
+      <div class="reveal-up"><a href="contact.html" class="btn-gold text-base px-8 py-4">Start a Custom Search <i class="ri-search-line"></i></a></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-apex-border pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div>
+          <a href="index.html" class="font-heading font-extrabold text-xl tracking-[0.15em] text-white">APEX<span class="text-apex-gold">.</span></a>
+          <p class="text-apex-muted mt-4 text-sm leading-relaxed">Curating exceptional automobiles for discerning drivers since 2009. Your journey to automotive excellence starts here.</p>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-white mb-5">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">About Us</a></li>
+            <li><a href="cars.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">Inventory</a></li>
+            <li><a href="services.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">Services</a></li>
+            <li><a href="contact.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-white mb-5">Services</h4>
+          <ul class="space-y-3">
+            <li><a href="services.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">New Vehicles</a></li>
+            <li><a href="services.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">Pre-Owned</a></li>
+            <li><a href="services.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">Financing</a></li>
+            <li><a href="services.html" class="text-apex-muted text-sm hover:text-apex-gold transition-colors">Service Center</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-white mb-5">Contact</h4>
+          <ul class="space-y-3">
+            <li class="text-apex-muted text-sm flex items-start gap-2"><i class="ri-map-pin-line mt-0.5 text-apex-gold"></i>1200 Wilshire Blvd, Suite 400<br>Los Angeles, CA 90025</li>
+            <li><a href="tel:+13105551234" class="text-apex-muted text-sm hover:text-apex-gold transition-colors flex items-center gap-2"><i class="ri-phone-line text-apex-gold"></i>(310) 555-1234</a></li>
+            <li><a href="mailto:info@apexmotors.com" class="text-apex-muted text-sm hover:text-apex-gold transition-colors flex items-center gap-2"><i class="ri-mail-line text-apex-gold"></i>info@apexmotors.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="section-divider mb-8"></div>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-apex-muted text-xs">&copy; 2024 Apex Motors. All rights reserved.</p>
+        <p class="text-apex-muted text-xs">Engineered with precision by <a href="https://dw33py.netlify.app" target="_blank" rel="noopener" class="text-apex-gold hover:underline">Dw33pY</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="ri-arrow-up-line"></i></button>
+  <a href="https://wa.me/13105551234" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="Chat on WhatsApp"><i class="ri-whatsapp-line text-white text-2xl"></i></a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
